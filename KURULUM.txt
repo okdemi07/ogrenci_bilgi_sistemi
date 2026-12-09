@@ -1,0 +1,20 @@
+ÖĞRENCİ VE VELİ BİLGİ YÖNETİM SİSTEMİ - HTTPS YAYIMLAMA PAKETİ
+==============================================================
+
+PAKET İÇERİĞİ:
+- index.html             : Ana uygulama dosyası (ogrenci_veli_sistemi-v8.html tabanlı, PWA uyumlu)
+- manifest.webmanifest   : iOS / Android "Ana Ekrana Ekle" (PWA) yapılandırması
+- service-worker.js      : HTTPS üzerinde çevrimdışı çalışma ve hızlı önbellekleme servisi
+- icons/                 : Ana ekran ve tarayıcı uygulama simgeleri (180x180, 192x192, 512x512)
+- .htaccess              : Apache / cPanel / Plesk sunucular için otomatik HTTPS yönlendirmesi
+- _headers               : Netlify / Cloudflare Pages / GitHub Pages uyumlu güvenlik başlıkları
+
+YAYIMLAMA ADIMLARI:
+1. ZIP içerisindeki TÜM dosya ve klasörleri (index.html, manifest.webmanifest, service-worker.js, icons/, .htaccess, _headers)
+   HTTPS destekli web sunucunuzun kök dizinine (public_html, www veya depo kök klasörüne) yükleyin.
+2. Tarayıcıdan https://alanadiniz.com adresine girin.
+3. iPhone (Safari) üzerinden "Paylaş > Ana Ekrana Ekle" seçeneğiyle tam ekran uygulama olarak kurabilirsiniz.
+
+VERİ GÜVENLİĞİ NOTU:
+- Tüm öğrenci, öğretmen ve servis verileri tarayıcının yerel depolama alanında (localStorage) tutulur; sunucuya gönderilmez.
+- Düzenli aralıklarla sağ üstteki "Dışa Aktar / Yedek > Tam Yedek İndir (.json)" menüsünden yedek alınız.
